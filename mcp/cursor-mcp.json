@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jyotish": {
+      "url": "https://api.jyotish.info/mcp",
+      "headers": { "x-api-key": "YOUR_KEY" }
+    }
+  }
+}

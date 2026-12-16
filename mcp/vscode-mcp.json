@@ -1,0 +1,17 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "jyotish-key",
+      "description": "JYOTISH.info API key (free at https://api.jyotish.info/console)",
+      "password": true
+    }
+  ],
+  "servers": {
+    "jyotish": {
+      "type": "http",
+      "url": "https://api.jyotish.info/mcp",
+      "headers": { "x-api-key": "${input:jyotish-key}" }
+    }
+  }
+}
